@@ -1,0 +1,73 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+*.launch
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Environment Variables ###
+.env
+.env.*
+!.env.example
+
+### Confidential Configuration ###
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secret.properties
+application-secret.yml
+application-secret.yaml
+secrets.properties
+secrets.yml
+
+### Logs ###
+*.log
+logs/
+
+### Security and Private Keys ###
+*.pem
+*.key
+*.p12
+*.jks
+*.pfx
+
+### Postman Private Environments ###
+*.postman_environment.json
+
+### Operating System Files ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### Temporary Files ###
+*.tmp
+*.bak
+*.swp

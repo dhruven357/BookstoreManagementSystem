@@ -1,0 +1,2361 @@
+{
+  "info": {
+    "_collection_link": "https://go.postman.co/collection/60757718-d8fc4cfd-e9a7-4705-81c5-070849a889fd?source=collection_link",
+    "_exporter_id": "60757718",
+    "_postman_id": "d8fc4cfd-e9a7-4705-81c5-070849a889fd",
+    "name": "Bookstore Management System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "item": [
+        {
+          "name": "Add Book",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"title\": \"Effective Java\",\r\n    \"author\": \"Joshua Bloch\",\r\n    \"isbn\": \"9780134685991\",\r\n    \"category\": \"Programming\",\r\n    \"description\": \"Java programming best practices\",\r\n    \"price\": 599.00,\r\n    \"stock\": 10\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Books",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Book by ID",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "1"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Search by Title",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "search",
+                "title"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "title",
+                  "value": "java"
+                }
+              ],
+              "raw": "http://localhost:8080/api/books/search/title?title=java"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Search by Author",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "search",
+                "author"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "author",
+                  "value": "joshua"
+                }
+              ],
+              "raw": "http://localhost:8080/api/books/search/author?author=joshua"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter by Category",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "category"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "category",
+                  "value": "Programming"
+                }
+              ],
+              "raw": "http://localhost:8080/api/books/category?category=Programming"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Book",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Book by ISBN",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "isbn",
+                "9780134685991"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/isbn/9780134685991"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Book by ID",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "2"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Book - Associated With Order",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Book",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"title\": \"Effective Java\",\r\n    \"author\": \"Joshua Bloch\",\r\n    \"isbn\": \"9780134685991\",\r\n    \"category\": \"Programming\",\r\n    \"description\": \"Java programming best practices\",\r\n    \"price\": 699.00,\r\n    \"stock\": 20\r\n}"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Book Management"
+    },
+    {
+      "item": [
+        {
+          "name": "Book Not Found",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "9999"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/9999"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ISBN Not Found",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "isbn",
+                "9999999999999"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/isbn/9999999999999"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Duplicate ISBN",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid Book Data",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"title\": \"\",\r\n    \"author\": \"\",\r\n    \"isbn\": \"9780132350884\",\r\n    \"category\": \"Programming\",\r\n    \"description\": \"Validation testing\",\r\n    \"price\": 0,\r\n    \"stock\": -5\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid Parameter Type",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "abc"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/abc"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Missing Request Parameter",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Negative Page Number",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid Page Size",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Exception Handling"
+    },
+    {
+      "item": [
+        {
+          "name": "Register Customer",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Dhruven Bhatol\",\r\n    \"email\": \"dhruven@example.com\",\r\n    \"password\": \"{{Bookstore@123}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Duplicate Email Registration",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Rahul Patel\",\r\n    \"email\": \"dhruven@example.com\",\r\n    \"password\": \"{{Rahul@12345}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid Email Registration",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Rahul Patel\",\r\n    \"email\": \"rahul123\",\r\n    \"password\": \"{{Rahul@12345}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Invalid Password Registration",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Rahul Patel\",\r\n    \"email\": \"rahul@example.com\",\r\n    \"password\": \"12345\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Empty Name Registration",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"\",\r\n    \"email\": \"testuser@example.com\",\r\n    \"password\": \"{{Test@12345}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Unauthorized Admin Registration",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Admin Test\",\r\n    \"email\": \"admintest@example.com\",\r\n    \"password\": \"Admin@12345\",\r\n    \"role\": \"ADMIN\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "BCrypt Password Byte Limit",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Password Test\",\r\n    \"email\": \"{{passwordtest@example.com}}\",\r\n    \"password\": \"{{你好你好你好你好你好你好你好你好你好你好你好你好你}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Register Second Customer",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "User Management"
+    },
+    {
+      "item": [
+        {
+          "name": "Login Customer",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login with Incorrect Password",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login with Unregistered Email",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login with Invalid Email Format",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login with Empty Password",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Book Without Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Book with Invalid Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Book with Customer Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Books Without Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Register Admin Test Account",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login Admin",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"admin@example.com\",\r\n    \"password\": \"{{Dhruven@1519}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add Book with Admin Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Book with Admin Token",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_17bo}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"title\": \"Clean Code\",\r\n    \"author\": \"Robert C. Martin\",\r\n    \"isbn\": \"9780132350884\",\r\n    \"category\": \"Programming\",\r\n    \"description\": \"A handbook of agile software craftsmanship\",\r\n    \"price\": 899.00,\r\n    \"stock\": 25\r\n}"
+            },
+            "header": [],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "3"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/3"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Book with Admin Token",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_17bo}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "books",
+                "3"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/books/3"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login Second Customer",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"rahul@example.com\",\r\n    \"password\": \"{{YOUR_TEST_PASSWORD}}\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/auth/login"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Authentication & Authorization"
+    },
+    {
+      "item": [
+        {
+          "name": "Place Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_16ib}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 2,\r\n            \"quantity\": 3\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Customer Orders",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_16ib}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "my-orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "page",
+                  "value": "0"
+                },
+                {
+                  "key": "size",
+                  "value": "10"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/my-orders?page=0&size=10"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Order by ID",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_16ib}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "1"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Orders (Admin)",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0t8h}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Filter Orders by Status (Admin)",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0t8h}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "page",
+                  "value": "0"
+                },
+                {
+                  "key": "size",
+                  "value": "10"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders?page=0&size=10"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Order Status (Admin)",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel Order (Customer)",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0cj2}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "1",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/1/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel Already Cancelled Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0cj2}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "1",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/1/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Insufficient Stock",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0cj2}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 2,\r\n            \"quantity\": 20\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Invalid Book ID",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0cj2}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 9999,\r\n            \"quantity\": 2\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Invalid Quantity",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{vault:json_web_token_1ehy}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 2,\r\n            \"quantity\": 0\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Duplicate Book Items",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Empty Items",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_1ehy}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": []\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Order - Invalid Status Transition",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11ek}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "1",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "SHIPPED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/1/status?status=SHIPPED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Orders - Unauthorized Customer",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_12cy}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Orders - No Token",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Order - Another Customer",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0vn8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "1"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/1"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order - Transaction Rollback",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_12cy}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 2,\r\n            \"quantity\": 3\r\n        },\r\n        {\r\n            \"bookId\": 99999,\r\n            \"quantity\": 2\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Confirm Paid Order - Admin",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0qbf}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "2",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "CONFIRMED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/2/status?status=CONFIRMED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel Paid Order - Customer",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "2",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/2/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel Paid Order - Duplicate Refund",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "2",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/2/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"items\": [\r\n        {\r\n            \"bookId\": 2,\r\n            \"quantity\": 1\r\n        }\r\n    ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Confirm COD Order - Admin",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0qbf}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "3",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "CONFIRMED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/3/status?status=CONFIRMED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ship COD Order - Admin",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0qbf}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "3",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "SHIPPED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/3/status?status=SHIPPED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deliver COD Order - Admin",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Confirm Order - Failed Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0o5s}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "4",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "CONFIRMED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/4/status?status=CONFIRMED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Confirm Order - Successful Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0o5s}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "4",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "CONFIRMED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/4/status?status=CONFIRMED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Confirm Order - Without Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0xjj}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "5",
+                "status"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "query": [
+                {
+                  "key": "status",
+                  "value": "CONFIRMED"
+                }
+              ],
+              "raw": "http://localhost:8080/api/orders/5/status?status=CONFIRMED"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel Unpaid Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_18f8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "5",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/5/cancel"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancel COD Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_18f8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "6",
+                "cancel"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/orders/6/cancel"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Order Management"
+    },
+    {
+      "item": [
+        {
+          "name": "Payment Management",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 2,\r\n    \"paymentMethod\": \"UPI\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Payment by Order ID",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "order",
+                "2"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments/order/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process Payment - Duplicate Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 2,\r\n    \"paymentMethod\": \"UPI\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process COD Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_11tp}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 3,\r\n    \"paymentMethod\": \"CASH_ON_DELIVERY\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process Payment - No Token",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 2,\r\n    \"paymentMethod\": \"UPI\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process Payment - Unauthorized Admin",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0qbf}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 2,\r\n    \"paymentMethod\": \"UPI\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Payment - Another Customer",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Payment - Admin",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_0qbf}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "order",
+                "2"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments/order/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Payment - Invalid Token",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{auth_secret_0ips}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "order",
+                "2"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments/order/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process Payment - Failed Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_18f8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 4,\r\n    \"paymentMethod\": \"UPI\",\r\n    \"simulateFailure\": true\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Retry Failed Payment",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_18f8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 4,\r\n    \"paymentMethod\": \"UPI\",\r\n    \"simulateFailure\": false\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Process Payment - Cancelled Order",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_18f8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"orderId\": 5,\r\n    \"paymentMethod\": \"UPI\",\r\n    \"simulateFailure\": false\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "payments"
+              ],
+              "port": "8080",
+              "protocol": "http",
+              "raw": "http://localhost:8080/api/payments"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Payment - Invalid Request",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Payment Management"
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_17bo",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_16ib",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0t8h",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0cj2",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1ehy",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_11ek",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_12cy",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0vn8",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_11tp",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0qbf",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_18f8",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0o5s",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0xjj",
+      "secret": true
+    }
+  ]
+}
